@@ -1,0 +1,3 @@
+1;Ana García Martínez;ana.garcia@empresa.com;Necesito configurar acceso a la base de datos del proyecto contabilidad para el equipo de finanzas;PENDIENTE
+2;Carlos López Rodríguez;carlos.lopez@compania.com;Problema con la conexión VPN corporativa, no puedo acceder a los servidores internos;EN_PROCESO
+3;María Fernández Silva;maria.fernandez@negocio.com;Solicito instalación del software de gestión de proyectos en mi equipo de trabajo;COMPLETADO
